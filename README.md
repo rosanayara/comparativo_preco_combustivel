@@ -38,15 +38,15 @@ O dashboard no Databricks foi projetado para oferecer uma visão clara do mercad
 
 Comparativo do preço médio de venda da gasolina aditivada
 
-![Texto Alternativo](C:\camadas\imagens\aditivada.png)
+<img width="799" height="420" alt="aditivada" src="https://github.com/user-attachments/assets/58d22a2b-71d5-4bbf-a318-63f70867c59c" />
 
 Comparativo do preço médio de venda do etanol
 
-![Texto Alternativo](C:\camadas\imagens\etanol.png)
+<img width="804" height="414" alt="etanol" src="https://github.com/user-attachments/assets/f383c09d-adc1-4b35-bf27-afdee08dc046" />
 
 Comparativo do preço médio de venda da gasolina 
 
-![Texto Alternativo](C:\camadas\imagens\gasolina.png)
+<img width="801" height="414" alt="gasolina" src="https://github.com/user-attachments/assets/50fe3ec3-76f7-4af6-b82c-09812ae25556" />
 
 ## Como Executar
  * Os scripts de tratamento estão na pasta /scripts e podem ser executados localmente em qualquer ambiente Python com Pandas instalado.
